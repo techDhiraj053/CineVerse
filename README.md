@@ -30,6 +30,6 @@ CineVerse is a modern, highly responsive movie and TV show discovery platform bu
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/your-username/CineVerse.git](https://github.com/techDhiraj053/CineVerse.git)
+   git clone https://github.com/techDhiraj053/CineVerse.git
    cd CineVerse
    ```
